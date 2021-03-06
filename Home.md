@@ -3,7 +3,7 @@ _[german language]_
 
 Meine schönen Brüder, meine schönen Schwestern*!
 
-Horatio Prime will sein Wort (und natürlich seine Gene....) im ganzen Universum verbreiten.
+_Horatio Prime_ will sein Wort (und natürlich seine Gene....) im ganzen Universum verbreiten.
 **Nun auch in deutscher Sprache!**
 
 Meine Bemühungen sind ans Ziel gekommen. Ich habe zudem auch die vier verschiedenen Enden übersetzt.

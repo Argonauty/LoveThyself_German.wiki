@@ -15,7 +15,7 @@ Korrekturen und Verbesserungsvorschläge (Screenshots oder das
 Zitieren der Textpassage helfen dabei extrem) sind jederzeit
 willkommen!
 
-## INSTALLTION
+## INSTALLATION
 Die Installation meiner Mod als manueller download im Zip-Archiv
 geschieht mittels überschreiben der englischen original Dateien.
 

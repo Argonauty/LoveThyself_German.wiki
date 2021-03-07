@@ -5,7 +5,7 @@ Meine schönen Brüder, meine schönen Schwestern*!
 
 _Horatio Prime_ will sein Wort (und natürlich seine Gene....) im ganzen Universum verbreiten.
 **Nun auch in deutscher Sprache!**
-
+![Horatio zero mistakes](http://martinmichael.de/gfx/games/horatio_zero.png)
 Meine Bemühungen sind ans Ziel gekommen. Ich habe zudem auch die vier verschiedenen Enden übersetzt.
 
 Ihr als Community seid hiermit eingeladen, zur Verbesserung dieser

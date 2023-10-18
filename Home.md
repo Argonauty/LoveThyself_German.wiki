@@ -1,6 +1,8 @@
 # Welcome to the LoveThyself_German wiki!
 _[german language]_
 
+## Alle 4 Story-Pfade (einschließlich 4 verschiedener Endungen) – und auch jener etwas heiklen „speziellen Endung“ – sollten korrekt funktionieren. Fehlermeldungen sind sehr willkommen!
+
 Meine schönen Brüder, meine schönen Schwestern*!
 
 _Horatio Prime_ will sein Wort (und natürlich seine Gene....) im ganzen Universum verbreiten.

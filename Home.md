@@ -23,9 +23,19 @@ willkommen!
 Die Installation meiner Mod als manueller download im Zip-Archiv
 geschieht mittels überschreiben der englischen original Dateien.
 
+Ich musste diese fiesen Python-Quelldateien direkt bearbeiten. Oh, ich habe das gehasst, weil der Compiler in Bezug auf Leerzeichen und Tabulatoren gnadenlos ist. Wer zum Teufel hat Python erfunden!? :/
+Einfach das ZIP-Archiv runterladen unter "Latest" (rechts in grün) )und nach Anleitung (siehe hier mein Wiki) die Dateien drüber kopieren.
+
+🛠 Mod-Download-[Link direkt](https://github.com/Argonauty/LoveThyself_German/files/6095946/LoveThyself_Argonauty_v100.zip)
+
+📃[Anleitung](https://github.com/Argonauty/LoveThyself_German/wiki)
+
+🎮 Das Game (free!):
+https://store.steampowered.com/app/949060/Love_Thyself__A_Horatio_Story/
+
 ## LINKS
 
-[Video Preview auf YouTube](https://youtu.be/sC6sXZ868Nk)
+[Video Preview auf YouTube](https://youtu.be/b9Wrk-D3PYI)
 
 [Das offizielle Games2Gether-Forum](https://www.games2gether.com/endless-space-2/forums/163-love-thyself)
 
@@ -33,8 +43,9 @@ geschieht mittels überschreiben der englischen original Dateien.
 AMPLITUDE-Discord-Kanal:
 #love-thyself-translations
 
+Habt Spaß!
 Seid schön - immer.
-Argonauty
+Argonauty (alias Mondtor auf @Youtube))
 
 *nicht ganz Lore konform ;)
 

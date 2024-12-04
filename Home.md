@@ -39,7 +39,7 @@ https://store.steampowered.com/app/949060/Love_Thyself__A_Horatio_Story/
 
 [Video Preview auf YouTube](https://youtu.be/b9Wrk-D3PYI)
 
-[Das offizielle Games2Gether-Forum](https://community.amplitude-studios.com/amplitude-studios/endless-space-2/forums/163-love-thyself/threads/34095-love-thyself-german-mod-translation)
+[Das offizielle Forum](https://community.amplitude-studios.com/amplitude-studios/endless-space-2/forums/163-love-thyself/threads/34095-love-thyself-german-mod-translation)
 
 ... oder auch auf dem entsprechenden
 AMPLITUDE-Discord-Kanal:

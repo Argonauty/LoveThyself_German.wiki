@@ -26,7 +26,7 @@ Die Installation meiner Mod als manueller Download im Zip-Archiv geschieht mitte
 
 Einfach das ZIP-Archiv runterladen unter "Latest" (rechts in grün) ) und nach Anleitung, siehe hier mein [Wiki](https://github.com/Argonauty/LoveThyself_German/wiki), die Dateien drüber kopieren.
 
-Ich musste diese fiesen Python-Quelldateien direkt bearbeiten. Oh, ich habe das gehasst, weil der Compiler in Bezug auf Leerzeichen und Tabulatoren gnadenlos ist. Wer zum Teufel hat Python erfunden!? :/
+Ich musste diese fiesen Python-Quelldateien direkt bearbeiten. Oh, ich habe das gehasst, weil der Compiler in Bezug auf Leerzeichen und Tabulatoren gnadenlos ist. Als Java-Entwickler etwas quälend, finde ich. Wer zum Teufel hat Python erfunden!? ;)
 
 🛠 Mod-Download-[Link direkt](https://github.com/Argonauty/LoveThyself_German/files/6095946/LoveThyself_Argonauty_v100.zip)
 
